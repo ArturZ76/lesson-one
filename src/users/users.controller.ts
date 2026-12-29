@@ -1,4 +1,5 @@
 import { Body, Controller, Delete, Get, Param, Patch, Post, Query } from '@nestjs/common';
+import { UsersService } from './users.service';
 
 @Controller('users')
 export class UsersController {
@@ -8,7 +9,7 @@ export class UsersController {
     DELETE /user/:id
     */
     @Get() //GET /users or /users?role=value //query param
-    findAll(@Query('role') role?: 'INTERN' | 'ENGINEER' | 'ADMIN') {
+    findAll(@Query('role') role?: 'DARKARTPROTECTION' | 'TRANSMUTATION' | 'HEADMASTER' | 'POTIONS') {
         return [];
     }
 
